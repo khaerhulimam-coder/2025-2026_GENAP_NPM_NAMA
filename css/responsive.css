@@ -1,0 +1,374 @@
+/* =====================================================
+   RESPONSIVE.CSS
+   Universitas Handayani Makassar
+===================================================== */
+
+
+/* =====================================================
+   LAPTOP (1200px)
+===================================================== */
+
+@media (max-width:1200px){
+
+    .hero h1{
+        font-size:46px;
+    }
+
+    .hero{
+        gap:40px;
+    }
+
+}
+
+
+/* =====================================================
+   TABLET (992px)
+===================================================== */
+
+@media (max-width:992px){
+
+    section{
+        padding:70px 5%;
+    }
+
+    .navbar{
+        padding:0 5%;
+    }
+
+    .hero{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        padding-top:60px;
+
+    }
+
+    .hero-content{
+
+        order:2;
+
+    }
+
+    .hero-image{
+
+        order:1;
+
+    }
+
+    .hero-image img{
+
+        margin:auto;
+
+        max-width:500px;
+
+    }
+
+    .welcome{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .contact-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .news-page{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .sidebar{
+
+        margin-top:40px;
+
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE (768px)
+===================================================== */
+
+@media (max-width:768px){
+
+    /* Navbar */
+
+    .navbar{
+
+        height:80px;
+
+        position:relative;
+
+    }
+
+    .logo-text h2{
+
+        font-size:18px;
+
+    }
+
+    .logo-text span{
+
+        font-size:12px;
+
+    }
+
+    .menu-toggle{
+
+        display:block;
+
+    }
+
+    .menu{
+
+        position:absolute;
+
+        top:80px;
+
+        left:0;
+
+        width:100%;
+
+        background:#005BAC;
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:0;
+
+        display:none;
+
+        padding:20px 0;
+
+    }
+
+    .menu.show{
+
+        display:flex;
+
+    }
+
+    .menu li{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    .menu a{
+
+        display:block;
+
+        padding:15px;
+
+    }
+
+    /* Hero */
+
+    .hero{
+
+        min-height:auto;
+
+        padding:60px 20px;
+
+    }
+
+    .hero h1{
+
+        font-size:36px;
+
+    }
+
+    .hero p{
+
+        font-size:16px;
+
+    }
+
+    .hero-button{
+
+        justify-content:center;
+
+    }
+
+    /* Banner */
+
+    .page-banner h1{
+
+        font-size:32px;
+
+    }
+
+    .page-banner p{
+
+        font-size:16px;
+
+    }
+
+    /* Statistics */
+
+    .statistics{
+
+        grid-template-columns:1fr 1fr;
+
+    }
+
+    /* Card */
+
+    .program-container,
+    .gallery-container,
+    .featured-container,
+    .advantage-container,
+    .leader-container,
+    .value-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE (576px)
+===================================================== */
+
+@media (max-width:576px){
+
+    .hero h1{
+
+        font-size:30px;
+
+    }
+
+    .hero-subtitle{
+
+        font-size:16px;
+
+    }
+
+    .hero-button{
+
+        flex-direction:column;
+
+    }
+
+    .btn-primary,
+    .btn-secondary{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    .statistics{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .stat-box h2{
+
+        font-size:32px;
+
+    }
+
+    .welcome-content h2,
+    .featured h2,
+    .advantages h2,
+    .program h2,
+    .gallery h2,
+    .leaders h2{
+
+        font-size:28px;
+
+    }
+
+    .page-banner{
+
+        padding:60px 20px;
+
+    }
+
+    .page-banner h1{
+
+        font-size:28px;
+
+    }
+
+    .contact-form,
+    .contact-info,
+    .registration-form{
+
+        padding:25px;
+
+    }
+
+    footer{
+
+        font-size:14px;
+
+    }
+
+}
+
+/* ==========================================
+LIGHTBOX RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+    #lightbox img{
+
+        width:95%;
+
+    }
+
+    #close-lightbox{
+
+        right:20px;
+
+        font-size:35px;
+
+    }
+
+}
+
+/* ==========================================
+FOOTER RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+.footer{
+
+    text-align:center;
+
+}
+
+.footer-logo{
+
+    margin:auto;
+
+    display:block;
+
+}
+
+.footer-container{
+
+    gap:30px;
+
+}
+
+}
+

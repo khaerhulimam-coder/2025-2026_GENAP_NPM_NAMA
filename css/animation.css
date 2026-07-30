@@ -1,0 +1,417 @@
+/* =====================================================
+   ANIMATION.CSS
+   Universitas Handayani Makassar
+===================================================== */
+
+
+/* ======================================
+FADE IN
+====================================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* ======================================
+SLIDE LEFT
+====================================== */
+
+@keyframes slideLeft{
+
+    from{
+
+        opacity:0;
+        transform:translateX(-60px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateX(0);
+
+    }
+
+}
+
+
+/* ======================================
+SLIDE RIGHT
+====================================== */
+
+@keyframes slideRight{
+
+    from{
+
+        opacity:0;
+        transform:translateX(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateX(0);
+
+    }
+
+}
+
+
+/* ======================================
+ZOOM IN
+====================================== */
+
+@keyframes zoomIn{
+
+    from{
+
+        opacity:0;
+        transform:scale(.8);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:scale(1);
+
+    }
+
+}
+
+
+/* ======================================
+FLOAT
+====================================== */
+
+@keyframes floating{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* ======================================
+HERO
+====================================== */
+
+.hero-content{
+
+    animation:slideLeft 1s ease;
+
+}
+
+.hero-image{
+
+    animation:slideRight 1s ease;
+
+}
+
+.hero-image img{
+
+    animation:floating 4s ease-in-out infinite;
+
+}
+
+
+/* ======================================
+PAGE BANNER
+====================================== */
+
+.page-banner h1{
+
+    animation:fadeIn 1s ease;
+
+}
+
+.page-banner p{
+
+    animation:fadeIn 1.3s ease;
+
+}
+
+
+/* ======================================
+STATISTICS
+====================================== */
+
+.stat-box{
+
+    animation:zoomIn .8s ease;
+
+}
+
+
+/* ======================================
+CARD
+====================================== */
+
+.program-card,
+.news-card,
+.gallery-item,
+.advantage-card,
+.featured-card,
+.value-card,
+.leader-card,
+.contact-info,
+.contact-form,
+.registration-form{
+
+    animation:fadeIn .8s ease;
+
+}
+
+
+/* ======================================
+HOVER CARD
+====================================== */
+
+.program-card,
+.news-card,
+.gallery-item,
+.advantage-card,
+.featured-card,
+.value-card,
+.leader-card{
+
+    transition:.35s;
+
+}
+
+.program-card:hover,
+.news-card:hover,
+.gallery-item:hover,
+.advantage-card:hover,
+.featured-card:hover,
+.value-card:hover,
+.leader-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+/* ======================================
+BUTTON
+====================================== */
+
+.btn-primary,
+.btn-secondary{
+
+    transition:.3s;
+
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-4px) scale(1.03);
+
+}
+
+.btn-secondary:hover{
+
+    transform:translateY(-4px) scale(1.03);
+
+}
+
+
+/* ======================================
+IMAGE
+====================================== */
+
+.gallery-item img{
+
+    transition:.5s;
+
+}
+
+.gallery-item:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.program-card img{
+
+    transition:.5s;
+
+}
+
+.program-card:hover img{
+
+    transform:scale(1.05);
+
+}
+
+
+/* ======================================
+LINK
+====================================== */
+
+.menu a{
+
+    transition:.3s;
+
+}
+
+.menu a:hover{
+
+    transform:translateY(-2px);
+
+}
+
+
+/* ======================================
+FORM
+====================================== */
+
+input,
+textarea,
+select{
+
+    transition:.3s;
+
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+
+    transform:scale(1.01);
+
+}
+
+
+/* ======================================
+FOOTER
+====================================== */
+
+footer{
+
+    animation:fadeIn 1s ease;
+
+}
+
+/* ======================================
+FLOATING IMAGE
+====================================== */
+
+@keyframes floating{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-18px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ======================================
+SCROLL REVEAL
+====================================== */
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(70px);
+
+    transition:all .8s ease;
+
+}
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/* ======================================
+FOOTER ANIMATION
+====================================== */
+
+.footer-box a{
+
+    transition:.3s;
+
+}
+
+.footer-box a:hover{
+
+    transform:translateX(8px);
+
+}
+
+/* ======================================
+TWINKLE
+====================================== */
+
+@keyframes twinkle{
+
+    0%{
+
+        opacity:.3;
+
+    }
+
+    50%{
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        opacity:.3;
+
+    }
+
+}
+
+
